@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: ai-voice-detector-api
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: standard
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: DETECTOR_MODEL_ID
+        value: MelodyMachine/Deepfake-audio-detection-V2
+      - key: DETECTOR_DEVICE
+        value: cpu
+      - key: CORS_ORIGINS
+        value: '["https://voiceguard.ai"]'
+    healthCheckPath: /api/health
