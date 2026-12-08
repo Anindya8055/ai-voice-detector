@@ -1,5 +1,8 @@
 # VoiceGuard AI — AI Voice Detector
 
+![AI Voice Detector](docs/cover.jpg)
+
+
 A production-ready web application that detects whether an uploaded audio recording is AI-generated or human speech, with forensic-grade analysis: probability scores, confidence rating, waveform/spectrogram visualization, and a plain-English explanation.
 
 ## Tech Stack
