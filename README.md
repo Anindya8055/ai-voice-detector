@@ -5,6 +5,16 @@
 
 A production-ready web application that detects whether an uploaded audio recording is AI-generated or human speech, with forensic-grade analysis: probability scores, confidence rating, waveform/spectrogram visualization, and a plain-English explanation.
 
+## Screenshots
+
+**Upload a recording**
+
+![Upload a recording](docs/screenshots/upload.jpg)
+
+**Result: verdict, probability, waveform and spectrogram**
+
+![Result: verdict, probability, waveform and spectrogram](docs/screenshots/result.jpg)
+
 ## Tech Stack
 
 - **Frontend**: Next.js 14 (App Router), TypeScript, Tailwind CSS, Framer Motion, Recharts, react-dropzone
